@@ -1,0 +1,6 @@
+{
+  "name": "CLAIMRADAR AI — Vendor Return Claim Recovery Control Tower",
+  "description": "Never Let Recoverable Money Expire. Detect, verify, prioritize, and recover vendor-fault return claims before deadlines close.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
